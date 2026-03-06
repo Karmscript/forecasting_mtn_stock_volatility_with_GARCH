@@ -6,7 +6,7 @@ The project was completed as part of the **WorldQuant University Data Science La
 
 ---
 
-## 🔍 Project Overview
+## Project Overview
 
 The objective of this project is to **model and forecast stock return volatility** using historical equity data, with a specific focus on  MTN Group.
 
@@ -19,7 +19,7 @@ The workflow spans:
 
 ---
 
-## 🧱 Project Structure
+##  Project Structure
 
 
 - Packaged models for reuse
@@ -30,7 +30,7 @@ The workflow spans:
 
 ---
 
-## 📊 Assignment Highlights
+##  Assignment Highlights
 
 - Modeled volatility for **MTN Group (MTNOY)**
 - Trained GARCH(1,1) models on 2,500 observations
@@ -40,7 +40,7 @@ The workflow spans:
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - Python
 - Pandas, NumPy
@@ -52,7 +52,7 @@ The workflow spans:
 
 ---
 
-## 🚀 Key Takeaways
+## Key Takeaways
 
 - Practical experience with **time series volatility modeling**
 - Strong exposure to **financial data engineering**
@@ -61,7 +61,7 @@ The workflow spans:
 
 ---
 
-## 📌 Next Steps
+##  Next Steps
 
 Potential extensions include:
 - Comparing GARCH with ML-based volatility models
@@ -71,4 +71,4 @@ Potential extensions include:
 
 ---
 
-📫 *Feel free to explore the code or reach out for collaboration or feedback.*
+ *Feel free to explore the code or reach out for collaboration or feedback.*
